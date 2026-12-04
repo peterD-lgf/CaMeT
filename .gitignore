@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated large data (rebuild via DATA.md; DO NOT commit)
+results/good/
+results/good_dl/
+results/drugood/
+results/cache/
+results/ckpt*/
+results/runs/
+results/scope/
+data/
+external/SuGAr/
+external/GRM/
+
+# Build artefacts
+*.pdf.tmp
+*.aux
+*.log
+*.out
+*.toc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
